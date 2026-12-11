@@ -1,25 +1,34 @@
 
-<h1>
+
+<div align="center">
+  <h1>
   Hi, I'm Maria Eduarda Maia!
   <img src="https://media.tenor.com/0Tr2bkpHI2IAAAAi/hello.gif" width="55" alt="Hello">
 </h1>
 
-<h3>Software Engineer</h3>
+  <h3>Software Engineer</h3>
 
-**PUCRS Graduate · Former Dell Technologies Intern**
+  <p>
+    <strong>PUCRS Graduate · Former Dell Technologies Intern</strong>
+  </p>
 
-*Full-Stack Development · Cloud Computing · Artificial Intelligence · Project Management*
+  <p>
+    <em>Full-Stack Development · Cloud Computing · Artificial Intelligence · Project Management</em>
+  </p>
 
-<p>
-  <a href="https://www.linkedin.com/in/maria-eduarda-wendel-maia-74a375241/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:mariawendelmaia@gmail.com">
-    <img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+  <p>
+    <a href="https://www.linkedin.com/in/maria-eduarda-wendel-maia-74a375241/">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    </a>
+    <a href="mailto:mariawendelmaia@gmail.com">
+      <img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    </a>
+  </p>
+
+</div>
 
 <br>
+
 
 ---
 
