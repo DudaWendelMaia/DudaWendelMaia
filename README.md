@@ -1,34 +1,25 @@
 
-
-<div align="center">
-  <h1>
+<h1>
   Hi, I'm Maria Eduarda Maia!
   <img src="https://media.tenor.com/0Tr2bkpHI2IAAAAi/hello.gif" width="55" alt="Hello">
 </h1>
 
-  <h3>Software Engineer</h3>
+<h3>Software Engineer</h3>
 
-  <p>
-    <strong>PUCRS Graduate · Former Dell Technologies Intern</strong>
-  </p>
+**PUCRS Graduate · Former Dell Technologies Intern**
 
-  <p>
-    <em>Full-Stack Development · Cloud Computing · Artificial Intelligence · Project Management</em>
-  </p>
+*Full-Stack Development · Cloud Computing · Artificial Intelligence · Project Management*
 
-  <p>
-    <a href="https://www.linkedin.com/in/maria-eduarda-wendel-maia-74a375241/">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-    <a href="mailto:mariawendelmaia@gmail.com">
-      <img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-    </a>
-  </p>
-
-</div>
+<p>
+  <a href="https://www.linkedin.com/in/maria-eduarda-wendel-maia-74a375241/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:mariawendelmaia@gmail.com">
+    <img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
 <br>
-
 
 ---
 
@@ -91,15 +82,7 @@ Beyond technology, I enjoy playing video games, reading, and exploring new areas
 ![Scrum](https://img.shields.io/badge/Scrum-0052CC?style=for-the-badge)
 ![Agile](https://img.shields.io/badge/Agile_Methodologies-24292F?style=for-the-badge)
 
-## Education & Experience
-
-### Pontifical Catholic University of Rio Grande do Sul — PUCRS
-
-**Bachelor's Degree in Software Engineering**
-
-- Academic experience in software development, software architecture, requirements engineering, databases, project management, cloud computing, and agile methodologies.
-
-- Participation in software development projects through AGES (Experimental Software Agency), working in collaboration with real-world clients and multidisciplinary teams.
+## Experience & Education
 
 ### Dell Technologies
 
@@ -119,6 +102,13 @@ Beyond technology, I enjoy playing video games, reading, and exploring new areas
 - Practical application of programming and software engineering concepts.
 - Development of problem-solving skills through programming exercises and technical challenges.
 
+### Pontifical Catholic University of Rio Grande do Sul — PUCRS
+
+**Bachelor's Degree in Software Engineering**
+
+Academic experience in software development, software architecture, requirements engineering, databases, project management, cloud computing, and agile methodologies.
+
+Participation in software development projects through AGES (Experimental Software Agency), working in collaboration with real-world clients and multidisciplinary teams.
 
 ## Areas of Interest
 
