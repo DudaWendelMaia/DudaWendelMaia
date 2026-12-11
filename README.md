@@ -4,12 +4,24 @@
   <img src="https://media.tenor.com/0Tr2bkpHI2IAAAAi/hello.gif" width="55" alt="Hello">
 </h1>
 
-**Software Engineer | Full-Stack Development**
+<h3>Software Engineer</h3>
 
-Cloud Computing · Artificial Intelligence · Project Management
+**PUCRS Graduate · Former Dell Technologies Intern**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maria-eduarda-wendel-maia-74a375241/)
-[![Email](https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mariawendelmaia@gmail.com)
+*Full-Stack Development · Cloud Computing · Artificial Intelligence · Project Management*
+
+<p>
+  <a href="https://www.linkedin.com/in/maria-eduarda-wendel-maia-74a375241/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:mariawendelmaia@gmail.com">
+    <img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
+<br>
+
+---
 
 ## About Me
 
@@ -70,7 +82,15 @@ Beyond technology, I enjoy playing video games, reading, and exploring new areas
 ![Scrum](https://img.shields.io/badge/Scrum-0052CC?style=for-the-badge)
 ![Agile](https://img.shields.io/badge/Agile_Methodologies-24292F?style=for-the-badge)
 
-## Experience & Education
+## Education & Experience
+
+### Pontifical Catholic University of Rio Grande do Sul — PUCRS
+
+**Bachelor's Degree in Software Engineering**
+
+- Academic experience in software development, software architecture, requirements engineering, databases, project management, cloud computing, and agile methodologies.
+
+- Participation in software development projects through AGES (Experimental Software Agency), working in collaboration with real-world clients and multidisciplinary teams.
 
 ### Dell Technologies
 
@@ -90,13 +110,6 @@ Beyond technology, I enjoy playing video games, reading, and exploring new areas
 - Practical application of programming and software engineering concepts.
 - Development of problem-solving skills through programming exercises and technical challenges.
 
-### Pontifical Catholic University of Rio Grande do Sul — PUCRS
-
-**Bachelor's Degree in Software Engineering**
-
-Academic experience in software development, software architecture, requirements engineering, databases, project management, cloud computing, and agile methodologies.
-
-Participation in software development projects through AGES (Experimental Software Agency), working in collaboration with real-world clients and multidisciplinary teams.
 
 ## Areas of Interest
 
